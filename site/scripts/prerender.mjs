@@ -10,7 +10,7 @@ const distDir = path.join(siteDir, 'dist');
 const serverDir = path.join(siteDir, 'dist-server');
 const base = process.env.SITE_BASE ?? '/';
 const basename = base.replace(/\/$/, '');
-const origin = process.env.SITE_ORIGIN ?? 'https://supreeth-kashyap.github.io';
+const origin = process.env.SITE_ORIGIN ?? 'https://pada.heysup.me';
 
 const { render, routes } = await import(pathToFileURL(path.join(serverDir, 'entry-server.js')).href);
 const template = await readFile(path.join(distDir, 'index.html'), 'utf8');

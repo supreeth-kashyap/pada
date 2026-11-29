@@ -21,7 +21,7 @@ const angularLib = path.join(angularRepo, 'projects/pada-ds');
 const check = process.argv.includes('--check');
 
 export const LINKS = {
-  site: 'https://supreeth-kashyap.github.io/pada/',
+  site: 'https://pada.heysup.me/',
   reactStorybook: 'https://main--6ad73b69f7d2adf27e282417.chromatic.com',
   angularStorybook: 'https://main--6ad72a0038bb5d0de784c60f.chromatic.com',
   reactRepo: 'https://github.com/supreeth-kashyap/pada',

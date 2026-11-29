@@ -7,16 +7,16 @@
   <a href="https://github.com/supreeth-kashyap/pada/releases"><img src="https://img.shields.io/github/v/release/supreeth-kashyap/pada?color=f59e0b&label=release" alt="Latest release"></a>
   <a href="https://main--6ad73b69f7d2adf27e282417.chromatic.com"><img src="https://img.shields.io/badge/storybook-React-ff4785" alt="Storybook"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/npm/l/pada-ds?color=78716c" alt="MIT licence"></a>
-  <a href="https://supreeth-kashyap.github.io/pada/"><img src="https://img.shields.io/badge/docs-website-0c0a09" alt="Website and docs"></a>
+  <a href="https://pada.heysup.me/"><img src="https://img.shields.io/badge/docs-website-0c0a09" alt="Website and docs"></a>
 </p>
 
 <p align="center">
-  <a href="https://supreeth-kashyap.github.io/pada/"><strong>Website</strong></a> ·
-  <a href="https://supreeth-kashyap.github.io/pada/docs/getting-started/">Getting started</a> ·
-  <a href="https://supreeth-kashyap.github.io/pada/docs/components/">Components</a> ·
-  <a href="https://supreeth-kashyap.github.io/pada/docs/tokens/">Tokens</a> ·
+  <a href="https://pada.heysup.me/"><strong>Website</strong></a> ·
+  <a href="https://pada.heysup.me/docs/getting-started/">Getting started</a> ·
+  <a href="https://pada.heysup.me/docs/components/">Components</a> ·
+  <a href="https://pada.heysup.me/docs/tokens/">Tokens</a> ·
   <a href="https://main--6ad73b69f7d2adf27e282417.chromatic.com">Storybook</a> ·
-  <a href="https://supreeth-kashyap.github.io/pada/changelog/">Changelog</a>
+  <a href="https://pada.heysup.me/changelog/">Changelog</a>
 </p>
 
 # Pada for React
@@ -42,7 +42,7 @@ Pada (पाद, Sanskrit for *foot*: the part that carries the weight) is a uni
 
 ## Documentation
 
-The [Pada website](https://supreeth-kashyap.github.io/pada/) has the guides (getting started, theming, tokens, foundations, headless, building with AI) and a page for every component: when to use it, best practices and accessibility, with a live preview and links to both Storybooks. Storybook is the API reference, with a playground and the tokens for each component.
+The [Pada website](https://pada.heysup.me/) has the guides (getting started, theming, tokens, foundations, headless, building with AI) and a page for every component: when to use it, best practices and accessibility, with a live preview and links to both Storybooks. Storybook is the API reference, with a playground and the tokens for each component.
 
 ## Packages
 
@@ -176,7 +176,7 @@ npm run dev           # the website, rendering the library from source
 npm run storybook     # Storybook on http://localhost:6006
 npm test              # Vitest, Testing Library and axe
 npm run build         # library, types, tokens and the API manifest into projects/pada-ds/dist/
-npm run build:site    # the website into site/dist/ (SITE_BASE=/pada/ for GitHub Pages)
+npm run build:site    # the website into site/dist/ (served from "/"; set SITE_BASE for a sub-path)
 npm run docs:data     # rebuild content/docs.json after editing content/components/*.md
 npm run storybook:sync -- ../pada-ds-angular   # copy the Storybook docs pages to Angular
 ```

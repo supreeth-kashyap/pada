@@ -29,7 +29,8 @@ jobs:
       - run: npm run build:site
         env:
           # The path the site is served from: "/pada/" for the project site, "/" for a custom domain.
-          SITE_BASE: /pada/
+          SITE_BASE: /
+          SITE_ORIGIN: https://pada.heysup.me
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/dist

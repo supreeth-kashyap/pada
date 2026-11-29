@@ -1,4 +1,4 @@
-/** Prefixes a site path with the deploy base ("/" locally, "/pada/" on GitHub Pages). */
+/** Prefixes a site path with the deploy base ("/" by default; `SITE_BASE` overrides it). */
 export function asset(path: string) {
   return `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
 }

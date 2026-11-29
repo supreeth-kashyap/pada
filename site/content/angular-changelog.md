@@ -6,7 +6,7 @@
 
 - **Storybook.** New Docs pages, shared with the React Storybook and synced from the pada repo (`stories/docs`, `.storybook/pada-docs`): introduction, getting started, theming, tokens, foundations (colour, typography, spacing and density, radius, elevation, motion, icons), building with AI, and legacy and migration. Every component's docs page now shows best practices, a playground, an AI prompt, its tokens and its accessibility notes.
 - **Storybook toolbar.** Theme, accent, neutral, density, radius and contrast switches set the `data-*` attributes on every story, as in the React Storybook. The accessibility (axe) panel is enabled.
-- **Docs site.** Usage guidelines for every component are on the [Pada website](https://supreeth-kashyap.github.io/pada/docs/components/).
+- **Docs site.** Usage guidelines for every component are on the [Pada website](https://pada.heysup.me/docs/components/).
 - `tokens:check` skips `.storybook`, which holds Storybook's docs styles rather than library styles.
 - **Fix: text contrast meets WCAG AA (4.5:1) in both themes**, synced from pada-ds.
   - `--pada-color-<intent>-on-solid` picks white or black from the fill's relative luminance, so text on any solid fill reaches at least 4.58:1 for every `data-accent`, including `custom`.

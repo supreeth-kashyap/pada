@@ -5,8 +5,8 @@ import path from 'node:path';
 const lib = path.resolve(import.meta.dirname, '../projects/pada-ds/src');
 
 // The Pada website. It imports `pada-ds` from source, so changes to a component show up here
-// without a library build. `SITE_BASE` is the path the site is served from ("/pada/" on GitHub
-// Pages); scripts/prerender.mjs renders every route to static HTML after the build.
+// without a library build. `SITE_BASE` is the path the site is served from ("/" on
+// pada.heysup.me); scripts/prerender.mjs renders every route to static HTML after the build.
 export default defineConfig({
   plugins: [react()],
   base: process.env.SITE_BASE ?? '/',
